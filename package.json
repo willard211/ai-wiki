@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "flue dev --workspace .flue",
+    "dev": "flue dev --workspace .flue --target node",
     "build": "flue build --workspace .flue --target node",
     "start": "flue run orchestrator --workspace .flue"
   },
